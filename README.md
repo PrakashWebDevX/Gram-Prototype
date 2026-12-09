@@ -20,3 +20,4 @@ Then open `http://localhost:8080/` (or test a Panchayat QR route directly at `ht
 - **Department Portal**: Dashboard KPIs (Total, New, Pending, In Progress, Resolved, Overdue), Filterable Assigned Queue, Officer Actions (Accept, Reject, Mark In Progress, Mark Resolved, Add Remarks), Resolution Update form, and Department Reports.
 - **Main Admin Portal**: Union Dashboard (40 GPs, 2,450 Citizens, 1,280 Complaints, 4 interactive SVG charts), 40 Gram Panchayat Directory (Arasampattu through Viriyur), 6 Service Departments, Centralized Complaint Routing, User Directory, Analytics & Demo Exports, and Application Settings.
 - **Panchayat QR Code Demo**: Generates scannable QR posters for `/register?gp=01` through `/register?gp=40` and preselects the selected Panchayat in the registration form.
+# Gram-Prototype
